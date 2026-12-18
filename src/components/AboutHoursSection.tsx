@@ -1,22 +1,7 @@
 import { Clock, MapPin, Navigation, Phone } from 'lucide-react';
 import { useState } from 'react';
-import { BUSINESS_HOURS, SITE_INFO } from '../data/shampoochData';
+import { BUSINESS_HOURS, SALON_PHOTOS, SITE_INFO } from '../data/shampoochData';
 import { RevealSection } from './RevealSection';
-
-const SALON_PHOTOS = [
-  {
-    id: 'salon-interior',
-    label: 'Reception & Lobby',
-    src: '/src/assets/images/shampooch/about-salon.jpg',
-    alt: 'Inside Shampooch reception desk with signature teal wall and paw cut-out gate',
-  },
-  {
-    id: 'salon-exterior',
-    label: 'Chula Vista Storefront',
-    src: '/src/assets/images/shampooch/about-featured.jpg',
-    alt: 'Shampooch Pet Grooming storefront entrance at 1034 Broadway Ste. 101',
-  },
-];
 
 export function AboutHoursSection() {
   const [photoIdx, setPhotoIdx] = useState(0);

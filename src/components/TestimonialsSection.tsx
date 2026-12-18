@@ -1,6 +1,6 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { TESTIMONIALS } from '../data/shampoochData';
+import { TESTIMONIAL_BG, TESTIMONIALS } from '../data/shampoochData';
 import { RevealSection } from './RevealSection';
 
 export function TestimonialsSection() {
@@ -19,7 +19,7 @@ export function TestimonialsSection() {
     <section className="relative py-20 lg:py-28 bg-[#121A1E] text-white overflow-hidden border-b border-white/10">
       {/* Authentic Testimonial Backdrop Photo + Measured Scrim */}
       <img
-        src="/src/assets/images/shampooch/testimonial-bg.jpg"
+        src={TESTIMONIAL_BG}
         alt="Calm golden dog resting after grooming at Shampooch"
         referrerPolicy="no-referrer"
         className="absolute inset-0 w-full h-full object-cover object-center opacity-35"
