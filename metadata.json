@@ -1,0 +1,6 @@
+{
+  "name": "Shampooch Pet Grooming — San Diego",
+  "description": "Best pet grooming in San Diego. High-end dog and cat grooming, baths, tidies, and breed standard styling in Chula Vista, CA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
